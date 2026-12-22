@@ -15,6 +15,6 @@ spring:
     name: demo
 
   mongodb:
-    uri: mongodb+srv://sanibaisoya001_db_user:smv1qETULyUYfMIv@cluster0.lw2s3yw.mongodb.net/quora_db?retryWrites=true&w=majority
+    uri: ${MONGO_URL}
     database: quora_db
     auto-index-creation: true
