@@ -24,11 +24,11 @@ public class Question {
 
     @NotBlank(message = "Title is required")
     @Size(min = 10, max = 100, message = "Size of the title in between 10 to 100 words")
-    private String Title;
+    private String title;
 
     @NotBlank(message = "Content is required")
     @Size(min = 10, max = 1000, message = "Size of Content in between 10 to 1000 words")
-    private String Content;
+    private String content;
 
     @CreatedDate
     private LocalDateTime created_at;
